@@ -35,7 +35,7 @@ One draft, written to be full of AI tells:
 - The two AI-pattern critics only ever deleted or swapped words. The voice critic was the only one that put anything back.
 - One veto caught a fix that would have traded an em dash for another banned pattern.
 
-That is one draft. How it treats writing that was already fine hasn't been measured.
+Those numbers are from my private version, before I reworded the agents for this repo, and they cover one draft. How it treats writing that was already fine hasn't been measured.
 
 ## Install
 
