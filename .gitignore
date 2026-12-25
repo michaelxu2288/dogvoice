@@ -1,0 +1,7 @@
+# your own writing stays out of git
+skills/my-voice/references/voice-profile.md
+skills/my-voice/references/samples.md
+
+.panel/
+.DS_Store
+__pycache__/
